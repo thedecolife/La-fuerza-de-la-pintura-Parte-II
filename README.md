@@ -1,1 +1,2 @@
 # La-fuerza-de-la-pintura-Parte-II
+Con la pintura se pueden crear también efectos muy interesantes dentro del ambiente, pudiendo, por ejemplo, destacar elementos estructurales de la vivienda, como podrían ser las vigas, de una manera original. Al elegir un color intenso para pintarlas se genera un contraste con el resto del techo, el cual se debe mantener en una tonalidad neutra para crear ese resultado marcado.
